@@ -1,8 +1,10 @@
 # Black Kite — Ghost Signal
 
+**[Play Black Kite in your browser](https://black-kite.vercel.app/)** · [Flight controls](#flight)
+
 A browser prototype set around Gulshan Lake, Dhaka, Bangladesh. Black Kite and Ghost Signal are working titles. The mission is fictional. The game uses an assisted flight model, with FPV, chase and downward survey cameras.
 
-![Black Kite flying above Gulshan Lake](assets/cover.jpg)
+[![Black Kite flying above Gulshan Lake](assets/cover.jpg)](https://black-kite.vercel.app/)
 
 ## Play or publish
 
